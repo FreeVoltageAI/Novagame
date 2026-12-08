@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1e3a8a" stop-opacity="0.95" />
+      <stop offset="65%" stop-color="#0f172a" stop-opacity="1" />
+      <stop offset="100%" stop-color="#070b14" stop-opacity="1" />
+    </radialGradient>
+    <linearGradient id="cyanMetal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7dd3fc" />
+      <stop offset="50%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#2563eb" />
+    </linearGradient>
+    <linearGradient id="goldAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fde047" />
+      <stop offset="100%" stop-color="#f59e0b" />
+    </linearGradient>
+  </defs>
+
+  <!-- Dış Zırhlı Altıgen Kalkan -->
+  <polygon points="128,12 232,70 232,186 128,244 24,186 24,70" fill="url(#bgGlow)" stroke="url(#cyanMetal)" stroke-width="6" />
+  <polygon points="128,26 218,77 218,179 128,230 38,179 38,77" fill="none" stroke="#1e293b" stroke-width="2" />
+
+  <!-- Yörünge Halkaları -->
+  <ellipse cx="128" cy="128" rx="84" ry="30" transform="rotate(-24 128 128)" fill="none" stroke="#38bdf8" stroke-width="3.5" stroke-opacity="0.8" />
+  <ellipse cx="128" cy="128" rx="68" ry="22" transform="rotate(24 128 128)" fill="none" stroke="#818cf8" stroke-width="2" stroke-dasharray="10 6" />
+
+  <!-- Merkez Yıldız Çekirdeği & Komuta Amblemi -->
+  <circle cx="128" cy="128" r="34" fill="#090d16" stroke="url(#cyanMetal)" stroke-width="4" />
+  <polygon points="128,82 141,116 176,128 141,140 128,174 115,140 80,128 115,116" fill="url(#cyanMetal)" />
+  <circle cx="128" cy="128" r="10" fill="url(#goldAccent)" />
+
+  <!-- Yörünge Uyduları -->
+  <circle cx="203" cy="95" r="5.5" fill="#38bdf8" />
+  <circle cx="53" cy="161" r="4.5" fill="#f59e0b" />
+</svg>
